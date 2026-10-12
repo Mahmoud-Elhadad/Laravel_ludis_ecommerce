@@ -32,12 +32,12 @@ class AuthEcommController extends Controller
         if(Auth::guard('ecomm')->attempt($cerdentials)){
             return to_route("ludis.index");
         }else{
-            return to_route("ecomm.login")->with("erorr" , "E-mail or Password are not valid");
+            return to_route("ecomm.login")->with("erorr" , "E-mail or Password is not valid");
         }
     }
 
     public function ecomm_logout(){
-        
+
         Auth::guard("ecomm")->logout();
         return to_route("ecomm.login");
     }
