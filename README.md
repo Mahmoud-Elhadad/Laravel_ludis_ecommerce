@@ -31,7 +31,7 @@ A full-stack e-commerce platform built with **Laravel 12** and **PHP 8.2**, feat
 |---|---|
 | Backend | Laravel 12, PHP 8.2 |
 | ORM | Eloquent |
-| Frontend | Blade, Tailwind CSS v4 |
+| Frontend | Blade, Bootstrap (CoreUI) |
 | Build tool | Vite 7 |
 | HTTP client | Axios |
 | Testing | Pest 3 |
